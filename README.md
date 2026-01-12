@@ -1,4 +1,4 @@
-## Hi there 👋
+## doing everything at once and nothing at all
 
 <!--
 **Sendoger/Sendoger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
